@@ -13,45 +13,30 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1\. First, switch ON the computer and open the Autodesk Fusion 360 software.
 
-2\. Sign in to Fusion 360 using your Autodesk account.
+1\. Click on File → New Design to create a new design.
 
-3\. Click on File → New Design to create a new design.
+2\. Click on Create Sketch and select the XY Plane.
 
-4\. Open Document Settings and select the units as Millimetres (mm).
+3\. Draw a vertical construction line and a horizontal construction line through the origin.
 
-5\. Click on Create Sketch and select the XY Plane.
+4\. Draw the top outer circle using the Circle Tool with a diameter of Ø32 mm.
 
-6\. Draw a vertical construction line and a horizontal construction line through the origin.
+5\. Draw the inner circle at the same centre with a diameter of Ø20 mm.Draw the left-side circle with a radius of R10 mm and position its centre at (-47, -26) mm. 
 
-7\. Draw the top outer circle using the Circle Tool with a diameter of Ø32 mm.
+6\. Draw the right-side circle with a radius of R10 mm and position its centre at (47, -26) mm.
 
-8\. Draw the inner circle at the same centre with a diameter of Ø20 mm.
+7\. Draw the bottom outer circle with a diameter of Ø20 mm and position its centre at (0, -50) mm.Draw the bottom inner circle with a diameter of Ø10 mm at the same centre.
 
-9\. Position the top circle centre at (0, 65) mm from the origin.
+8\. Use the Arc Tool to connect the upper portion of the sketch with the side portions using the given radius of R64 mm.
 
-10\. Draw the left-side circle with a radius of R10 mm and position its centre at (-47, -26) mm.
+9\. Draw the curved side portions using the R20 mm radius.Create the connecting curves around the side circular portions using the required R7 mm and R10 mm radii.
 
-11\. Draw the right-side circle with a radius of R10 mm and position its centre at (47, -26) mm.
+10\. Draw the central gear-shaped profile using the required diameter of Ø40 mm.Create the inner curved portions of the central profile using the R6 mm radius.
 
-12\. Draw the bottom outer circle with a diameter of Ø20 mm and position its centre at (0, -50) mm.
+11\. Use the Trim Tool to remove unwanted lines and apply the required dimensions using the Dimension Tool (D). Check the vertical measurements of 65 mm, 26 mm and 24 mm, and horizontal measurements of 47 mm on both sides.
 
-13\. Draw the bottom inner circle with a diameter of Ø10 mm at the same centre.
-
-14\. Use the Arc Tool to connect the upper portion of the sketch with the side portions using the given radius of R64 mm.
-
-15\. Draw the curved side portions using the R20 mm radius as shown in the given sketch.
-
-16\. Create the connecting curves around the side circular portions using the required R7 mm and R10 mm radii.
-
-17\. Draw the central gear-shaped profile using the required diameter of Ø40 mm.
-
-18\. Create the inner curved portions of the central profile using the R6 mm radius.
-
-19\. Use the Trim Tool to remove unwanted lines and apply the required dimensions using the Dimension Tool (D). Check the vertical measurements of 65 mm, 26 mm and 24 mm, and horizontal measurements of 47 mm on both sides.
-
-20\. Finally, check the complete sketch, apply the necessary geometric constraints, click on Finish Sketch, and save the drawing using File → Save.
+12\. Finally, check the complete sketch, apply the necessary geometric constraints, click on Finish Sketch, and save the drawing using File → Save.
 
 
 | Dimension                   | Measurement |
